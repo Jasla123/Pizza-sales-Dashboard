@@ -1,5 +1,5 @@
 ## Pizza Sales Dashboard (Power BI)
-Project Overview
+## Project Overview
 
 This project is a Pizza Sales Dashboard created using Power BI.
 It helps analyze sales performance, customer preferences, and business trends using interactive visuals.
