@@ -1,4 +1,4 @@
-## Pizza Sales Dashboard (Power BI)
+### Pizza Sales Dashboard (Power BI)
 ## Project Overview
 
 This project is a Pizza Sales Dashboard created using Power BI.
